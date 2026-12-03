@@ -1,5 +1,5 @@
 - name: "configure {{ server }} server"
-  hosts: local
+  hosts: localhost
   connection: local
   become: yes
   roles:
