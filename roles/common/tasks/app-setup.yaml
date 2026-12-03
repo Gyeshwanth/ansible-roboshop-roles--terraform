@@ -1,0 +1,26 @@
+- name: create directory
+  ansible.builtin.file:
+    path: /app
+    state: directory
+
+- name: Create roboshop system user
+  ansible.builtin.user:
+    name: roboshop
+    system: true
+    home: /app
+    shell: /sbin/nologin
+    comment: "roboshop system user"
+    state: present
+
+
+
+- name: "Download {{ server }}"
+  ansible.builtin.get_url:
+    url: "https://roboshop-artifacts.s3.amazonaws.com/{{ server }}-v3.zip"
+    dest: "/tmp/{{ server }}.zip"
+
+- name: "Extract {{ server }}.zip"
+  ansible.builtin.unarchive:
+    src: "/tmp/{{ server }}.zip"
+    dest: /app
+    remote_src: yes

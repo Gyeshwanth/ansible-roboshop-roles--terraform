@@ -1,0 +1,2 @@
+REDIS_ADDRESS: redis.yefy.shop
+MONGODB_ADDRESS: mongodb.yefy.shop
