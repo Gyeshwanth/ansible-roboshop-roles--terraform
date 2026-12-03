@@ -1,5 +1,6 @@
 - name: "configure {{ server }} server"
-  hosts: "{{ server }}"
+  hosts: local
+  connection: local
   become: yes
   roles:
     -  "{{ server }}"
