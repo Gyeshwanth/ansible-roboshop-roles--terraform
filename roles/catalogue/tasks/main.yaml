@@ -28,7 +28,7 @@
     state: present
 
 - name: check products are present
-  ansible.builtin.command: mongosh --host mongodb.yefy.shop --eval 'db.getMongo().getDBNames().indexOf("catalogue")'
+  ansible.builtin.command: mongosh --host {{ MONGO_ADDRESS }} --eval 'db.getMongo().getDBNames().indexOf("catalogue")'
   register: catalogue_output
 
 - name: printing catalogue_output
@@ -36,6 +36,6 @@
     msg: "{{ catalogue_output }}"
 
 - name: load products
-  ansible.builtin.shell: mongosh --host mongodb.yefy.shop </app/db/master-data.js
+  ansible.builtin.shell: mongosh --host {{ MONGO_ADDRESS }} </app/db/master-data.js
   when:  catalogue_output.stdout | int < 0
 
