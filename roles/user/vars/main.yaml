@@ -1,2 +1,2 @@
-REDIS_ADDRESS: redis.yefy.shop
-MONGODB_ADDRESS: mongodb.yefy.shop
+REDIS_ADDRESS: redis-{{ env }}.yefy.shop
+MONGODB_ADDRESS: mongodb-{{ env }}.yefy.shop
