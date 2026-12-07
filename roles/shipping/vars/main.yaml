@@ -1,2 +1,4 @@
 MYSQL_ADDRESS: mysql-{{ env }}.yefy.shop
+MYSQL_ROOT_USER: root
+MYSQL_ROOT_PASSWORD: RoboShop@1
 CART_ADDRESS: cart.backend-{{ env }}.yefy.shop
