@@ -1,5 +1,5 @@
-CART_HOST: cart.yefy.shop
-USER_HOST: user.yefy.shop
-RABBITMQ_HOST: rabbitmq.yefy.shop
+CART_HOST: cart.backend-{{ env }}.yefy.shop
+USER_HOST: user.backend-{{ env }}.yefy.shop
+RABBITMQ_HOST: rabbitmq.{{ env }}.yefy.shop
 RABBITMQ_USER: roboshop
 RABBITMQ_PASSWORD: roboshop123

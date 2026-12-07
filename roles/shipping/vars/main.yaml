@@ -1,2 +1,2 @@
 MYSQL_ADDRESS: mysql-{{ env }}.yefy.shop
-CART_ADDRESS: cart-{{ env }}.yefy.shop
+CART_ADDRESS: cart.backend-{{ env }}.yefy.shop
