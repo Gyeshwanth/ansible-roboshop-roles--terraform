@@ -1,2 +1,2 @@
-REDIS_ADDRESS: redis.yefy.shop
+REDIS_ADDRESS: redis-{{ env }}.yefy.shop
 CATALOGUE_ADDRESS: catalogue.backend-{{ env }}.yefy.shop
